@@ -1,0 +1,22 @@
+{
+  "deviceOrientation": "portrait",
+  "networkTimeout": {
+    "request": 5000,
+    "connectSocket": 5000,
+    "uploadFile": 5000,
+    "downloadFile": 500000
+  },
+  "permission": {
+    "scope.writePhotosAlbum": {
+      "desc": "用于保存拍照图片到相册"
+    }
+  },
+  "__warning__": "invalid game.json permission[\"scope.writePhotosAlbum\"]",
+  "subPackages": [
+    {
+      "name": "common",
+      "root": "/common/"
+    }
+  ],
+  "subContext": "openDataContext/"
+}
